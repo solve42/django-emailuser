@@ -1,1 +1,1 @@
-djangorestframework~=3.16.1
+djangorestframework~=3.18.3
